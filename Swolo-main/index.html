@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://fonts.cdnfonts.com/css/led-dot-matrix" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SWOLO</title>
+  <link rel="stylesheet" href="style.css" />
+ <script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/examples/jsm/controls/OrbitControls.js": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js",
+    "three/examples/jsm/postprocessing/EffectComposer.js": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/EffectComposer.js",
+    "three/examples/jsm/postprocessing/RenderPass.js": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/RenderPass.js",
+    "three/examples/jsm/postprocessing/UnrealBloomPass.js": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/UnrealBloomPass.js",
+    "three/examples/jsm/loaders/GLTFLoader.js": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/loaders/GLTFLoader.js"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- This is the canvas for the 3D vaporwave background, handled by script.js -->
+<canvas id="webgl"></canvas>
+<div id="loader"> <!-- A loader screen that displays while the page content is loading -->
+  <h1 class="loader-text">Loading CodeZilla...</h1>
+</div>
+  <div id="cursor"></div> <!-- A custom cursor element that will be controlled by JavaScript -->
+  <div id="overlay">  <!-- The main overlay content, displayed on top of the 3D background -->
+    <h1 class="floating-text">SWOLO</h1>
+    <p class="subtext">Generate custom soundtracks with AI. 🎸</p>
+  </div>
+<section>
+<!-- The main content section, which seems to be empty but might be used for future content -->
+</section>
+<section id="about" class="about-section reveal">
+  <div class="about-card">
+    <h2 class="about-heading">Let's Rock!</h2>
+    <p class="about-text">
+      Swolo is an AI-powered music composition tool built for creators. It generates original melodies and soundtracks based on genre, mood, and tempo — perfect for content, games, and media. 
+      With intuitive controls and real-time preview, users can fine-tune their tracks to match any creative vision. SWOLO leverages advanced machine learning models to ensure each composition is unique and copyright-safe, empowering you to focus on storytelling and production.
+    </p>
+  </div>
+</section>
+<!-- The 'Features' section, highlighting key functionalities of the app -->
+  <section class="reveal features-section">
+  <h2 class="features-heading">Features</h2>
+  <div class="feature-grid">
+    <div class="feature-card">
+      <h3>Genre-Based Composition</h3>
+      <p>Select a genre and let the AI compose a matching soundtrack.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Harmonizer</h3>
+      <p>Once you got your tune, sing over and mix it up!</p>
+    </div>
+    <div class="feature-card">
+      <h3>Interactive Playback</h3>
+      <p>Preview, download, and remix your tracks.</p>
+    </div>
+  </div>
+</section>
+<!-- The main Call to Action (CTA) section, prompting users to start creating music linking to the backend which uses AI to generate music-->
+ <section class="reveal main-action">
+  <div class="cta-container">
+    <h2 class="cta-heading">Ready to compose your soundtrack?</h2>
+    <p class="cta-subtext">Let AI turn your vibe into music magic. 🎶</p>
+    <a href="backend/index.html" class="cta-button">Generate Your Music</a>
+  </div>
+</section>
+<div class="bg-float circle1"></div>
+<div class="bg-float circle2"></div>
+<!-- The 'Pricing' section, outlining the different plans available -->
+<section class="pricing-section reveal">
+  <h2 class="pricing-title">Pricing Plans</h2> <!-- This is above the grid -->
+  <div class="pricing-grid">
+
+    <div class="feature-card starter-card">
+  <h3>Starter</h3>
+  <p>Basic features for small projects.</p>
+
+  <!-- Hidden details -->
+  <div class="plan-details">
+    <ul>
+      <li>15 Project</li>
+      <li>Basic Support</li>
+      <li>Community Access</li>
+    </ul>
+  </div>
+</div>
+   <div class="feature-card premium-card">
+  <h3>Premium Plan</h3>
+  <p>Best for power users</p>
+<!-- Plan details that are initially hidden and revealed on hover/click -->
+  <div class="plan-details">
+    <ul>
+      <li>Unlimited Projects</li>
+      <li>Priority Support</li>
+      <li>Advanced Analytics</li>
+    </ul>
+  </div>
+</div>
+</section>
+<!-- JavaScript files loaded as modules at the end of the body for performance -->
+<!-- `script.js` handles the threejs script for rendering the gramophone and waveform grid -->
+<script type="module" src="script.js"></script>
+</body>
+</html>
